@@ -58,7 +58,6 @@ export default function GenerateQR() {
                 <TouchableOpacity onPress={handleBack} style={styles.backButton}>
                     <Ionicons name="arrow-back" size={28} color="black" />
                 </TouchableOpacity>
-                <Text style={styles.headerTitle}>Return</Text>
                 <View style={{ width: 28 }} />
             </View>
             <Stack.Screen
